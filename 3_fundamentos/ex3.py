@@ -1,4 +1,4 @@
-phrase = 'O Python é uma linguagem de programação multiparadigma. Python foi criafo por Guido van Rossum.'
+phrase = 'O Python é uma linguagem de programação multiparadigma. Python foi criada por Guido van Rossum.'
 
 def countCharacters(element: str):
    myList: dict = {}
@@ -17,10 +17,8 @@ def countCharacters(element: str):
       index += 1
 
    sortedList: dict = dict(sorted(myList.items(), key=lambda x: x[1]))
-   key = next(reversed(sortedList.keys()))
-   value = next(reversed(sortedList.values()))
 
-   return [key, value]
+   return sortedList
 
 
 print(countCharacters(phrase))

@@ -18,21 +18,42 @@
 # count = 0
 
 # while count <= 5:
-#    print(count)   
 #    count +=1
-
 #    if count == 3:
 #       continue
+
+#    print(count)   
    
 
-name:str = 'Leonardo Marcatti da Silva'
-length = len(name) - 1
-newName:str = ''
-index = 0
+# name:str = 'Leonardo Marcatti da Silva'
+# length = len(name) - 1
+# newName:str = ''
+# index = 0
 
-while index <= length:
-   if name[index] != '':
-      newName += (f'*{name[index]}')
+# while index <= length:
+#    if name[index] != '':
+#       newName += (f'*{name[index]}')
       
-   index +=1
-print(newName)
+#    index +=1
+# print(newName)
+
+# text: str = 'Python'
+# index:int = 0
+
+
+# for character in text:
+#    print(character, index)
+#    index +=1
+
+
+numbers = range(0, 5, 1) # range(start, stop, step)
+
+for number in numbers:
+   if number == 3:
+      continue;
+   print(number)
+
+names:list = ['João', 'Maria', 'Eduardo', 'Mauro', 'Lucas', 'Fernanda']
+
+for index, name in enumerate(names): 
+   print(index, name)

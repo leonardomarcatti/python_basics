@@ -26,10 +26,20 @@ print(f'{name} o valor do produto é R${price:.2f}')
 # Fatiamento de strings
 # string[inicio:fim:passo]
 
-string: str = 'Leonardo Marcatti da Silva'
+string: str = 'batata'
+letter:dict = {}
+
+for char in string:
+   if letter.get(char):
+      letter[char] += 1
+   else :
+      letter[char] = 1
+
+
 
 print(string[::-1])
 print(len(string))
 newString = string[::-1]
 print(newString)
 print(string[0:len(string)-1:2])
+print(letter)

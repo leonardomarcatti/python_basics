@@ -1,4 +1,6 @@
 from datetime import date
+
+
 name = 'Leo'
 age = 47
 b = bool(1)
